@@ -1,5 +1,5 @@
 import pytest
-from mcp_spreadsheet_json.tools.transform_json import transform_json
+from mcp_excellente.tools.transform_json import transform_json
 
 def test_flat_mapping(tmp_path):
     csv_file = tmp_path / "test.csv"

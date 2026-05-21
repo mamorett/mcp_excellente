@@ -1,5 +1,5 @@
 from typing import Any
-from mcp_spreadsheet_json.core.json_builder import set_nested_value
+from mcp_excellente.core.json_builder import set_nested_value
 
 def apply_mapping(row: dict, mapping: dict) -> dict:
     """Apply mapping to a single row to construct a structured dictionary.

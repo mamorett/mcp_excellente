@@ -1,6 +1,6 @@
-from mcp_spreadsheet_json.core.dataframe_loader import load_spreadsheet
-from mcp_spreadsheet_json.core.path_utils import resolve_path
-from mcp_spreadsheet_json.tools.utils import row_to_dict, make_error
+from mcp_excellente.core.dataframe_loader import load_spreadsheet
+from mcp_excellente.core.path_utils import resolve_path
+from mcp_excellente.tools.utils import row_to_dict, make_error
 
 def preview_rows(
     path: str,

@@ -1,9 +1,9 @@
 import re
 import difflib
 from typing import Any, List, Dict
-from mcp_spreadsheet_json.core.dataframe_loader import load_spreadsheet
-from mcp_spreadsheet_json.core.path_utils import resolve_path
-from mcp_spreadsheet_json.tools.utils import make_error
+from mcp_excellente.core.dataframe_loader import load_spreadsheet
+from mcp_excellente.core.path_utils import resolve_path
+from mcp_excellente.tools.utils import make_error
 
 def normalize_string(s: str) -> str:
     """Normalize string for fuzzy matching: lowercase, strip, replace delimiters with space."""

@@ -1,6 +1,6 @@
 from typing import Union, List, Dict, Any
-from mcp_spreadsheet_json.core.schema_validator import validate_with_jsonschema
-from mcp_spreadsheet_json.tools.utils import make_error
+from mcp_excellente.core.schema_validator import validate_with_jsonschema
+from mcp_excellente.tools.utils import make_error
 
 def validate_json(
     data: Union[dict, list],

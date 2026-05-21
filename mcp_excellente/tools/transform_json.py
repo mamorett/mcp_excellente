@@ -1,11 +1,11 @@
 from typing import Any
 import pandas as pd
-from mcp_spreadsheet_json.core.dataframe_loader import load_spreadsheet
-from mcp_spreadsheet_json.core.path_utils import resolve_path
-from mcp_spreadsheet_json.core.chunking import iterate_chunks
-from mcp_spreadsheet_json.core.mapping_engine import apply_mapping
-from mcp_spreadsheet_json.core.template_engine import render_template
-from mcp_spreadsheet_json.tools.utils import row_to_dict, make_error
+from mcp_excellente.core.dataframe_loader import load_spreadsheet
+from mcp_excellente.core.path_utils import resolve_path
+from mcp_excellente.core.chunking import iterate_chunks
+from mcp_excellente.core.mapping_engine import apply_mapping
+from mcp_excellente.core.template_engine import render_template
+from mcp_excellente.tools.utils import row_to_dict, make_error
 
 def transform_json(
     path: str,

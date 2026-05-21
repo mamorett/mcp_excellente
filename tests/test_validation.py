@@ -1,7 +1,7 @@
 import pytest
 from pydantic import BaseModel, EmailStr
-from mcp_spreadsheet_json.tools.validate_json import validate_json
-from mcp_spreadsheet_json.core.schema_validator import validate_with_pydantic
+from mcp_excellente.tools.validate_json import validate_json
+from mcp_excellente.core.schema_validator import validate_with_pydantic
 
 schema = {
     "type": "object",

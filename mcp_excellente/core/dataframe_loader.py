@@ -1,7 +1,7 @@
 import os
 import pathlib
 import pandas as pd
-from mcp_spreadsheet_json.core.normalization import normalize_dataframe
+from mcp_excellente.core.normalization import normalize_dataframe
 
 def load_spreadsheet(
     path: str,

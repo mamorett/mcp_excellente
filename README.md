@@ -1,4 +1,4 @@
-# mcp-spreadsheet-json
+# mcp_excellente
 
 An MCP (Model Context Protocol) server that converts spreadsheets (CSV, XLSX, XLS) into structured JSON. It enables LLMs to inspect spreadsheets, infer schemas, transform rows into nested JSON structures using mappings or sandboxed Jinja2 templates, validate results against JSON schemas, and write output files.
 
@@ -21,7 +21,7 @@ An MCP (Model Context Protocol) server that converts spreadsheets (CSV, XLSX, XL
 ### User (via `uvx`)
 To run the server dynamically without manually cloning or compiling:
 ```bash
-uvx --from git+https://github.com/mamorett/mcp_excellente mcp-spreadsheet-json
+uvx --from git+https://github.com/mamorett/mcp_excellente mcp_excellente
 ```
 
 ### Developer (Local Setup)
@@ -59,7 +59,7 @@ Add the server to your MCP client configuration file (e.g. `claude_desktop_confi
       "args": [
         "--from",
         "git+https://github.com/mamorett/mcp_excellente",
-        "mcp-spreadsheet-json"
+        "mcp_excellente"
       ]
     }
   }

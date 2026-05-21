@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-spreadsheet-json"
+name = "mcp_excellente"
 version = "0.1.0"
 description = "MCP server: spreadsheet to structured JSON"
 requires-python = ">=3.11"
@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp-spreadsheet-json = "mcp_spreadsheet_json.server:cli"
+mcp_excellente = "mcp_excellente.server:cli"
 
 [tool.setuptools.packages.find]
-include = ["mcp_spreadsheet_json*"]
+include = ["mcp_excellente*"]

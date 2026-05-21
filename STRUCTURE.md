@@ -1,11 +1,11 @@
 # Project Structure Map
 
-This document describes the organization of the `mcp-spreadsheet-json` repository.
+This document describes the organization of the `mcp_excellente` repository.
 
-## 📦 1. Core Source Code (`mcp_spreadsheet_json/`)
+## 📦 1. Core Source Code (`mcp_excellente/`)
 This is the production Python package containing all logic for the MCP server.
 
-*   `mcp_spreadsheet_json/`
+*   `mcp_excellente/`
     *   `__init__.py` - Package entry and metadata.
     *   `server.py` - FastMCP server initialization and tool registrations.
     *   `core/` - Core processing algorithms (independent of the MCP protocol):
@@ -49,7 +49,7 @@ Demonstrates how the project works and contains assets used for demonstration.
 ## ⚙️ 4. Project Configuration
 Global files used for installation, package dependencies, and setup.
 
-*   `pyproject.toml` - Declares project dependencies, metadata, and the console script (`mcp-spreadsheet-json = "mcp_spreadsheet_json.server:cli"`) for `uvx`.
+*   `pyproject.toml` - Declares project dependencies, metadata, and the console script (`mcp_excellente = "mcp_excellente.server:cli"`) for `uvx`.
 *   `.env.example` - Example configuration variables (empty, as local runs do not require any).
 *   `README.md` - Setup and client configuration instructions.
 *   `LICENSE` - Open source license file.

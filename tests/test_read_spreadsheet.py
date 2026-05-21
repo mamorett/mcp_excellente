@@ -1,7 +1,7 @@
 import pytest
 import pandas as pd
-from mcp_spreadsheet_json.core.dataframe_loader import load_spreadsheet
-from mcp_spreadsheet_json.tools.read_spreadsheet import read_spreadsheet
+from mcp_excellente.core.dataframe_loader import load_spreadsheet
+from mcp_excellente.tools.read_spreadsheet import read_spreadsheet
 
 def test_csv_loading(tmp_path):
     csv_file = tmp_path / "test.csv"

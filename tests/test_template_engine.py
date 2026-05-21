@@ -1,5 +1,5 @@
 import pytest
-from mcp_spreadsheet_json.core.template_engine import render_template
+from mcp_excellente.core.template_engine import render_template
 
 def test_valid_template_rendering():
     template = '{"name": "{{ Name }}", "score": {{ Score + 10 }}}'

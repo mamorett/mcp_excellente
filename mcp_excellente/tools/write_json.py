@@ -1,7 +1,7 @@
 import json
 from typing import Any
-from mcp_spreadsheet_json.core.path_utils import resolve_path, ensure_directory
-from mcp_spreadsheet_json.tools.utils import make_error
+from mcp_excellente.core.path_utils import resolve_path, ensure_directory
+from mcp_excellente.tools.utils import make_error
 
 def write_json(
     data: Any,
