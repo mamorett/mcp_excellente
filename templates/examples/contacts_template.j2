@@ -1,0 +1,10 @@
+{
+  "user": {
+    "name": "{{ Name }}",
+    "email": "{{ Email }}",
+    "phone": {% if Phone %}"{{ Phone }}"{% else %}null{% endif %},
+    "company": {
+      "name": "{{ Company }}"
+    }
+  }
+}

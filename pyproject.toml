@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-spreadsheet-json"
+version = "0.1.0"
+description = "MCP server: spreadsheet to structured JSON"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp",
+    "pandas",
+    "openpyxl",
+    "pydantic",
+    "jinja2",
+    "jsonschema",
+    "python-dotenv",
+]
+
+[project.scripts]
+mcp-spreadsheet-json = "mcp_spreadsheet_json.server:cli"
+
+[tool.setuptools.packages.find]
+include = ["mcp_spreadsheet_json*"]

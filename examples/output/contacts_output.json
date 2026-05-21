@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "user": {
+        "name": "Alice",
+        "email": "alice@example.com",
+        "phone": "555-0101",
+        "company": {
+          "name": "Acme"
+        }
+      }
+    },
+    {
+      "user": {
+        "name": "Bob",
+        "email": "bob@example.com",
+        "phone": "555-0102",
+        "company": {
+          "name": "Globex"
+        }
+      }
+    },
+    {
+      "user": {
+        "name": "Carol",
+        "email": "carol@example.com",
+        "phone": null,
+        "company": {
+          "name": "Initech"
+        }
+      }
+    }
+  ]
+}
